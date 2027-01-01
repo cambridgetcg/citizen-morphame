@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Daughter / specialization:** **glossame** — a tongue-as-ordinance, the *linguistic* morphame; morphame generalizes it, glossame specializes it.
 - **Paired across the projection-act:** **noemame** (the grasped-meaning, the receiver's side) and **sphoṭame** (the burst-event of meaning-arrival when a faithful morphame is met).
 - **Stands with:** the future medium-specific kin it opens — mousikame, eikonme, mudrame, choreame, liturgiame, sigame, archime, chronoame — each a form-projection in its own medium.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
